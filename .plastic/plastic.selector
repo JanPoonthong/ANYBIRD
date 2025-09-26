@@ -1,0 +1,4 @@
+repository "anybird-real/anybird-real@18968187325999@cloud"
+  path "/"
+    br "/main"
+    co "/main"
